@@ -1,0 +1,100 @@
+{
+  "updated": "2026-12-01T00:00:00+02:00",
+  "region": "السودان — خريطة جغرافية وأرشيف تاريخي",
+  "view": {
+    "center": [
+      34.1092,
+      11.3253
+    ],
+    "zoom": 7.7
+  },
+  "zones": {
+    "type": "FeatureCollection",
+    "features": []
+  },
+  "cities": [
+    {
+      "name": "الروصيرص",
+      "lonlat": [
+        34.3535,
+        11.8765
+      ],
+      "side": "unknown",
+      "kind": "town"
+    },
+    {
+      "name": "الدمازين",
+      "lonlat": [
+        34.3535,
+        11.79
+      ],
+      "side": "unknown",
+      "kind": "capital"
+    },
+    {
+      "name": "باو",
+      "lonlat": [
+        34.0115,
+        11.3253
+      ],
+      "side": "unknown",
+      "kind": "town"
+    },
+    {
+      "name": "دندرو",
+      "lonlat": [
+        34.1418,
+        11.0624
+      ],
+      "side": "unknown",
+      "kind": "town"
+    },
+    {
+      "name": "بكوري",
+      "lonlat": [
+        34.6304,
+        11.0688
+      ],
+      "side": "unknown",
+      "kind": "town"
+    },
+    {
+      "name": "الكيلي",
+      "lonlat": [
+        34.3046,
+        10.9022
+      ],
+      "side": "unknown",
+      "kind": "town"
+    },
+    {
+      "name": "سالي",
+      "lonlat": [
+        34.1678,
+        10.7804
+      ],
+      "side": "unknown",
+      "kind": "town"
+    },
+    {
+      "name": "قيسان",
+      "lonlat": [
+        34.7769,
+        10.8541
+      ],
+      "side": "unknown",
+      "kind": "town"
+    },
+    {
+      "name": "الكرمك",
+      "lonlat": [
+        34.1906,
+        10.5496
+      ],
+      "side": "unknown",
+      "kind": "town"
+    }
+  ],
+  "events": [],
+  "notice": "لا توجد حالياً مناطق سيطرة تاريخية موثقة محمّلة. لا تُعرض السيطرة الحالية أو التحركات العسكرية."
+}
